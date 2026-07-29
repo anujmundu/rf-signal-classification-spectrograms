@@ -3,3 +3,12 @@ architecture.md
 development_plan.md
 prs.md
 repository_design.md
+
+# Datasets
+datasets/radioml2016/RML2016.10a_dict.pkl
+datasets/radioml2018/GOLD_XYZ_OSC.0001_1024.hdf5
+
+# Optional: ignore all downloaded datasets
+datasets/**
+!datasets/README.md
+!datasets/.gitkeep
