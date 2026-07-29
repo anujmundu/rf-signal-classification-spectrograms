@@ -1,0 +1,5 @@
+# Ignore project planning docs
+architecture.md
+development_plan.md
+prs.md
+repository_design.md
