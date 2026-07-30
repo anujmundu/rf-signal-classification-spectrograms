@@ -1,0 +1,27 @@
+{
+  "session_id": "obs_full_radioml_pipeline_1fa38068",
+  "pipeline_name": "full_radioml_pipeline",
+  "start_timestamp": "2026-07-30T03:03:05.518519+00:00",
+  "end_timestamp": "2026-07-30T03:03:15.863658+00:00",
+  "total_duration_ms": 10345.076199999312,
+  "total_events": 17,
+  "stage_timings": {
+    "inspection": 3365.2379999984987,
+    "preprocessing": 3581.015200004913,
+    "feature_extraction": 1.0283000010531396,
+    "training": 3339.137599992682,
+    "evaluation": 25.020899993251078,
+    "deployment": 32.236099999863654
+  },
+  "status": "WARNING",
+  "warnings": [
+    "Low accuracy on random initialization baseline."
+  ],
+  "errors": [],
+  "resource_stats": {
+    "python_version": "3.13.9",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD"
+  },
+  "metadata": {}
+}
