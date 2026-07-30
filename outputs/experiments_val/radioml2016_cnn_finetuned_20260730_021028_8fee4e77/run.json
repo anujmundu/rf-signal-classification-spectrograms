@@ -1,0 +1,56 @@
+{
+  "run_id": "radioml2016_cnn_finetuned_20260730_021028_8fee4e77",
+  "experiment_name": "radioml2016_cnn_finetuned",
+  "timestamp": "2026-07-30T02:10:28.210016+00:00",
+  "status": "completed",
+  "config_snapshot": {
+    "model_config": {
+      "model_name": "cnn",
+      "num_classes": 11,
+      "input_shape": [
+        128,
+        5
+      ],
+      "hidden_dims": [
+        256,
+        128
+      ],
+      "dropout_rate": 0.2,
+      "activation": "relu",
+      "extra_params": {},
+      "metadata": {}
+    },
+    "training_config": {
+      "epochs": 1,
+      "batch_size": 4,
+      "learning_rate": 0.001,
+      "optimizer": "adam",
+      "optimizer_params": {},
+      "scheduler": null,
+      "scheduler_params": {},
+      "loss_function": "cross_entropy",
+      "checkpoint_dir": "outputs/checkpoints_exp_val",
+      "save_top_k": 1,
+      "use_mixed_precision": false,
+      "metadata": {}
+    },
+    "parent_checkpoint": "C:\\Users\\anujm\\Desktop\\rf-signal-classification\\outputs\\checkpoints_exp_val\\cnn_epoch_001_loss_2.4818.pt"
+  },
+  "metrics_summary": {
+    "accuracy": 0.85,
+    "f1_score": 0.84,
+    "training_loss": 0.15
+  },
+  "artifact_references": {
+    "config_snapshot": "C:\\Users\\anujm\\Desktop\\rf-signal-classification\\outputs\\experiments_val\\radioml2016_cnn_finetuned_20260730_021028_8fee4e77\\config_snapshot.json",
+    "parent_checkpoint": "C:\\Users\\anujm\\Desktop\\rf-signal-classification\\outputs\\checkpoints_exp_val\\cnn_epoch_001_loss_2.4818.pt",
+    "checkpoint": "C:\\Users\\anujm\\Desktop\\rf-signal-classification\\outputs\\checkpoints_exp_val\\cnn_epoch_001_loss_2.4818.pt"
+  },
+  "parent_run_id": "radioml2016_cnn_baseline_20260730_021028_8ebb7a65",
+  "tags": [
+    "radioml2016",
+    "cnn",
+    "finetuned"
+  ],
+  "metadata": {}
+}

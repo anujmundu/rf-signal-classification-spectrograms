@@ -1,0 +1,33 @@
+{
+  "model_config": {
+    "model_name": "cnn",
+    "num_classes": 11,
+    "input_shape": [
+      128,
+      5
+    ],
+    "hidden_dims": [
+      256,
+      128
+    ],
+    "dropout_rate": 0.2,
+    "activation": "relu",
+    "extra_params": {},
+    "metadata": {}
+  },
+  "training_config": {
+    "epochs": 1,
+    "batch_size": 4,
+    "learning_rate": 0.001,
+    "optimizer": "adam",
+    "optimizer_params": {},
+    "scheduler": null,
+    "scheduler_params": {},
+    "loss_function": "cross_entropy",
+    "checkpoint_dir": "outputs/checkpoints_exp_val",
+    "save_top_k": 1,
+    "use_mixed_precision": false,
+    "metadata": {}
+  },
+  "parent_checkpoint": "C:\\Users\\anujm\\Desktop\\rf-signal-classification\\outputs\\checkpoints_exp_val\\cnn_epoch_001_loss_2.4818.pt"
+}
