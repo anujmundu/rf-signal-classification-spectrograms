@@ -1,0 +1,36 @@
+{
+  "exported_model_path": "C:\\Users\\anujm\\Desktop\\rf-signal-classification\\outputs\\deployments_val\\cnn_1.0.0_pytorch\\model_weights.pt",
+  "deployment_format": "pytorch",
+  "export_timestamp": "2026-07-30T02:30:57.769816+00:00",
+  "checksum": "caa6d850e20b25dc08d4bdce4d11f7794da4d481b7b5a0b06d60157c166b6736",
+  "package_version": "1.0.0",
+  "framework_version": "2.13.0+cpu",
+  "model_architecture": "cnn",
+  "config_snapshot": {
+    "model_config": {
+      "model_name": "cnn",
+      "num_classes": 11,
+      "input_shape": [
+        128,
+        5
+      ],
+      "hidden_dims": [
+        256,
+        128
+      ],
+      "dropout_rate": 0.2,
+      "activation": "relu",
+      "extra_params": {},
+      "metadata": {}
+    },
+    "deployment_config": {
+      "export_dir": "outputs/deployments_val",
+      "deployment_format": "pytorch",
+      "target_device": "cpu",
+      "package_version": "1.0.0",
+      "batch_size": 32,
+      "metadata": {}
+    }
+  },
+  "metadata": {}
+}
