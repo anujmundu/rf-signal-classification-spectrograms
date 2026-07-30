@@ -5,9 +5,9 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "rf-signal-classification"
 version = "1.0.0"
-description = "Production-grade deep learning framework for RF signal classification"
-authors = [{ name = "AI Engineering Team" }]
-license = { text = "MIT" }
+description = "Modular, production-grade deep learning framework for RF signal classification and modulation recognition"
+authors = [{ name = "AI Engineering Team", email = "anujmundu@gmail.com" }]
+license = "MIT"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
@@ -17,6 +17,8 @@ dependencies = [
     "pyyaml>=6.0",
     "matplotlib>=3.7.0",
     "seaborn>=0.12.0",
+    "torch>=2.0.0",
+    "scikit-learn>=1.2.0",
 ]
 
 [project.optional-dependencies]
